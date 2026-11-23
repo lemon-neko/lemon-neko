@@ -1,42 +1,42 @@
-<div align="center">
+![banner](assets/banner.jpg)
 
 # 羽白 · lemon-neko
 
-**把想法做成能跑起来的东西。**
-
-做 AI Agent 的工程实践，也做审美与共情相关的表达。
+揉着眼睛写代码的日子，偶尔做点东西出来。
 
 [个人站](https://lemon-neko.github.io) · [有感](https://yougan.ronniesheppsdiv.chatgpt.site) · [CareLink](https://carelink.pw)
 
-</div>
+<!-- roommates: claude | gpt | deepseek -->
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="assets/claude.png" width="160"> | <img src="assets/gpt.png" width="160"> | <img src="assets/deepseek.png" width="160"> |
+| Claude | GPT | DeepSeek |
+| 讲道理，但会骂人 | 讲话长，容易道歉 | 安静，偶尔抽象 |
 
 ---
 
-## 在做的方向
+## 在搞的东西
 
-- **Agent 工程**：可复现的可靠性评测、工具调用边界、失败恢复与成本控制
-- **可交付的产品**：从对话到工单闭环的真实业务链路，而不是停在 Demo
-- **创意与表达**：轻量互动、动态视觉，以及能被停下来看一眼的东西
+有点乱，大概分这几类：
 
-## 项目
-
-| 项目 | 它是什么 | 入口 |
+| 项目 | 说人话 | 怎么玩 |
 | --- | --- | --- |
-| **有感 yougan** | 收集创意、值得停留的美和让人共鸣的瞬间的公开作品集，含原创动态作品与策展路线 | [站点](https://yougan.ronniesheppsdiv.chatgpt.site) · [源码](https://github.com/lemon-neko/yougan) |
-| **CareLink 安序智护** | 面向老人、家属与养老服务机构的 AI 服务协同平台。老人对话表达需求，确认后进入工单，家属可核对进展 | [carelink.pw](https://carelink.pw) |
-| **Agent Reliability Arena** | 给自研 Agent 做一次可复现的上线前风险体检：Prompt Injection、越权工具、审批绕过、故障恢复与资源失控 | [在线 Demo](https://lemon-neko.github.io/agent-reliability-arena/) · [源码](https://github.com/lemon-neko/agent-reliability-arena) |
-| **Podcast Workspace** | 面向三人播客团队的本地优先制作工作台，从选题、录制到非破坏性剪辑 | [公开样例](https://lemon-neko.github.io/podcast-workspace-pages/) |
-| **羽白工作台** | 本地单用户工作台：日常待办与计时、AI 工作流验收、分层知识库 | [源码](https://github.com/lemon-neko/personal-creative-workspace) |
-| **个人站** | 原生 HTML / CSS / JavaScript 的星图式主页，可交互、可降级 | [lemon-neko.github.io](https://lemon-neko.github.io) · [源码](https://github.com/lemon-neko/lemon-neko.github.io) |
+| **有感 yougan** | 创意、审美与共情的集合地。给日常拍张陌生的照，放着慢慢看 | [站点](https://yougan.ronniesheppsdiv.chatgpt.site) · [源码](https://github.com/lemon-neko/yougan) |
+| **CareLink 安序智护** | 老人、家属、工作人员三个人围一个工单，不让人在养老服务里当透明人 | [carelink.pw](https://carelink.pw) |
+| **Agent Reliability Arena** | 给自研 Agent 做一次上线前体检：越权、泄密、Prompt Injection 这种事，先测再上 | [在线 Demo](https://lemon-neko.github.io/agent-reliability-arena/) · [源码](https://github.com/lemon-neko/agent-reliability-arena) |
+| **Podcast Workspace** | 三人播客团队的本地制作工作台，选题到录制再到剪辑 | [公开样例](https://lemon-neko.github.io/podcast-workspace-pages/) |
+| **羽白工作台** | 本地单用户工作台：待办、计时、AI 工作流验收、分层知识库 | [源码](https://github.com/lemon-neko/personal-creative-workspace) |
+| **个人站** | 原生 HTML/CSS/JS 做的星图主页，能跑也能降级 | [lemon-neko.github.io](https://lemon-neko.github.io) · [源码](https://github.com/lemon-neko/lemon-neko.github.io) |
 
-## 一些习惯
+## 一些不那么正经的习惯
 
-- 先让事情能跑通，再让它好看
-- 写清楚边界和验收方式，比写更多功能重要
-- 能本地跑的，就别依赖云和付费 API
+- 能跑通再说，跑通了再想好不好看
+- 先写清楚边界和验收，别为了写代码而写代码
+- 能本地跑的，就别硬往云上塞
 
 ## 交流
 
-有想法、想指正，或者只是想聊聊，欢迎在对应仓库开 Issue。
+有想法、吐槽，或者想一起搞点抽象的东西，去对应仓库开 Issue 就行。
 
-<sub>这个仓库的 README 会直接展示在 [我的 GitHub 主页](https://github.com/lemon-neko)。</sub>
+<sub>这个 README 会显示在 [我的 GitHub 主页](https://github.com/lemon-neko)。图是本人站里的室友，侵权请联系本人。</sub>
