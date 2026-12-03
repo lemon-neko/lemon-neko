@@ -2,11 +2,13 @@
 
 **AI 全栈工程师 · 4 年研发经验 · AI Infra 背景**
 
-做过 C++ 上位机、模型推理优化和大模型推理引擎测评。现在做 Agent 应用，从测模型跑得多快，到看 AI 能不能把事情办完。
+这里是羽白的存档点。主线还在加载，支线已经开了三个 repo。隐藏结局我自己写。
+
+> **足够抽象才足够具体。**
+>
+> *Enough abstraction makes it concrete.*
 
 [个人站](https://lemon-neko.github.io/) · [访客终端](https://lemon-neko.github.io/#playground)
-
-> Enough abstraction makes it concrete.
 
 ## 最近在做
 
