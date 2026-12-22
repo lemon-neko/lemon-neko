@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lemon-neko.github.io/">个人站</a> ·
+  <a href="https://lemon-neko.github.io/">个人站</a> 
 </p>
 
 > **足够抽象才足够具体。**
