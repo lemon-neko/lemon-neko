@@ -41,16 +41,14 @@
 - **AI Infra** — 模型推理优化、大模型推理引擎测评
 - **产品与表达** — 交互式知识图谱、动效设计、写作与播客
 
-写代码时信三件事：先跑通，再好看；边界和验收写清楚，再谈更多功能；能本地跑，就别硬往云上塞。
-
-<sub>常用：Python · TypeScript · FastAPI · SQLite · Node.js · C++</sub>
+<sub>常用：Python · C++ · TypeScript · FastAPI · SQLite · Node.js</sub>
 
 ## 三位 AI 室友
 
 | Claude | GPT | DeepSeek |
 | :---: | :---: | :---: |
 | <img src="assets/claude.png" height="72" alt=""> | <img src="assets/gpt.png" height="72" alt=""> | <img src="assets/deepseek.png" height="72" alt=""> |
-| 合上书才开始补刀 | 刚填一个坑，又开两个 | 会摸鱼，也会救场 |
+| 最吃压力之人 | 没有不能做的需求 | 会摸鱼，也会救场 |
 
 一起工作的好伙伴，去[访客终端](https://lemon-neko.github.io/#playground)点头像就能聊哦！
 
