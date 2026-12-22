@@ -1,5 +1,3 @@
-<img src="assets/banner.jpg" alt="羽白 · YUBAI — Personal Universe" width="100%">
-
 <h1 align="center">羽白 · YUBAI</h1>
 
 <p align="center">
